@@ -1,0 +1,6 @@
+name = "doubao-nobel-vdw-2d-magnetism-physics-skill"
+version = "0.1.0"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
